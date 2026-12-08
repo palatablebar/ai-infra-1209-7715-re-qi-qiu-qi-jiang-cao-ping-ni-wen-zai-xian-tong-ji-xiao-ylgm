@@ -1,0 +1,17 @@
+{
+  "reference_stats": {
+    "lapse_rate_c_per_100m": {"count": 12, "mean": 1.45, "m2": 2.88},
+    "surface_wind_mps": {"count": 12, "mean": 2.6, "m2": 10.4},
+    "shear_index": {"count": 12, "mean": 0.32, "m2": 0.26},
+    "dewpoint_spread_c": {"count": 12, "mean": 4.8, "m2": 18.6},
+    "slope_deg": {"count": 12, "mean": 3.5, "m2": 14.2}
+  },
+  "scoring_weights": {
+    "lapse_rate_c_per_100m": 0.85,
+    "surface_wind_mps": -1.15,
+    "shear_index": -1.40,
+    "dewpoint_spread_c": 0.65,
+    "slope_deg": -0.75
+  },
+  "bias": 0.90
+}

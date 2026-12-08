@@ -1,0 +1,16 @@
+services:
+  meadow-rank-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "20215:8000"
+    environment:
+      MEADOW_DB_PATH: /tmp/hotair_meadow.sqlite
+      MEADOW_POLICY_PATH: /app/configs/meadow_policy.json
+      MEADOW_SEED_PATH: /app/configs/meadow_seed.json
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=2)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3

@@ -1,0 +1,33 @@
+{
+  "policy_id": "meadow_dawn_v1",
+  "version": 1,
+  "temperature": 1.35,
+  "ood_energy_threshold": -1.25,
+  "max_consecutive_terrain": 2,
+  "sliding_window_size": 4,
+  "target_slots": 8,
+  "terrain_quotas": {
+    "valley": 0.35,
+    "ridge": 0.25,
+    "terrace": 0.25,
+    "basin": 0.15
+  },
+  "wind_sector_cap": 3,
+  "inversion_clearance_windows": [
+    {
+      "window_id": "dawn_break_alpha",
+      "terrain": "basin",
+      "start_utc": "2026-06-15T06:00:00Z",
+      "end_utc": "2026-06-15T07:30:00Z",
+      "reason": "清晨盆地逆温消散期低层紊流"
+    },
+    {
+      "window_id": "ridge_shear_beta",
+      "terrain": "ridge",
+      "start_utc": "2026-06-15T07:30:00Z",
+      "end_utc": "2026-06-15T09:00:00Z",
+      "reason": "山脊热力对流抬升风切变窗口"
+    }
+  ],
+  "welford_eps": 1e-8
+}

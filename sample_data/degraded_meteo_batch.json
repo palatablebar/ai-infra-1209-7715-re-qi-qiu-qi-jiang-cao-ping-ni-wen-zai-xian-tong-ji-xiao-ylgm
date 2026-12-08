@@ -1,0 +1,60 @@
+{
+  "request_id": "dispatch-20260615-degraded-02",
+  "pilot_id": "CAPT-ZHOU-11",
+  "basket_load_kg": 460.0,
+  "preferred_terrains": ["ridge", "valley"],
+  "candidates": [
+    {
+      "meadow_id": "MDW-OOD-99",
+      "name": "强切变乱流垭口",
+      "terrain": "ridge",
+      "wind_sector": "NW",
+      "launch_utc": "2026-06-15T05:30:00Z",
+      "lapse_rate_c_per_100m": -4.8,
+      "surface_wind_mps": 18.5,
+      "shear_index": 4.6,
+      "dewpoint_spread_c": 0.2,
+      "slope_deg": 19.5,
+      "relevance_label": 0
+    },
+    {
+      "meadow_id": "MDW-BAD-NA",
+      "name": "坏探头缺失草坪",
+      "terrain": "valley",
+      "wind_sector": "N",
+      "launch_utc": "2026-06-15T05:40:00Z",
+      "lapse_rate_c_per_100m": "N/A",
+      "surface_wind_mps": -999,
+      "shear_index": 0.30,
+      "dewpoint_spread_c": 4.1,
+      "slope_deg": 2.9,
+      "relevance_label": 0
+    },
+    {
+      "meadow_id": "MDW-WIN-EDGE",
+      "name": "盆地逆温起点草坪",
+      "terrain": "basin",
+      "wind_sector": "E",
+      "launch_utc": "2026-06-15T06:00:00Z",
+      "lapse_rate_c_per_100m": 1.52,
+      "surface_wind_mps": 2.1,
+      "shear_index": 0.25,
+      "dewpoint_spread_c": 4.9,
+      "slope_deg": 1.9,
+      "relevance_label": 0
+    },
+    {
+      "meadow_id": "MDW-WIN-FREE",
+      "name": "盆地逆温终点放行草坪",
+      "terrain": "basin",
+      "wind_sector": "SE",
+      "launch_utc": "2026-06-15T07:30:00Z",
+      "lapse_rate_c_per_100m": 1.50,
+      "surface_wind_mps": 2.2,
+      "shear_index": 0.27,
+      "dewpoint_spread_c": 5.0,
+      "slope_deg": 2.1,
+      "relevance_label": 0
+    }
+  ]
+}

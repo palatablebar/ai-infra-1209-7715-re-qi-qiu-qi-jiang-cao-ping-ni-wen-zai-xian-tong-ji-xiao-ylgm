@@ -1,0 +1,10 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hotair_meadow_rank"
+version = "0.1.0"
+description = "热气球起降草坪精排与地形打散及逆温窗重排引擎"
+requires-python = ">=3.11"
+dependencies = []
